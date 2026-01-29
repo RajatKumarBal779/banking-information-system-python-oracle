@@ -1,14 +1,6 @@
 # 🏦 Banking Information System (Python + Oracle DB)
 
-## 📑 Table of Contents
-- [Overview](#overview)
-- [Features](#features)
-- [Concepts Used](#concepts-used)
-- [Learning Outcomes](#learning-outcomes)
-- [How to Run](#how-to-run)
-- [Contributing](#contributing)
 
----
 
 ## 📌 Overview
 The **Banking Information System** is a console-based Python application that simulates basic banking and ATM operations using an **Oracle Database**.  
