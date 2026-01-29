@@ -1,0 +1,16 @@
+def menu():
+    print("="*70)
+    print("\t\t Banking Information System")
+    print("="*70)
+    print("\t1. Open An Account")
+    print("\t2. Pin Generate")
+    print("\t3. Pin Change")
+    print("\t4. Deposit")
+    print("\t5. Withdraw")
+    print("\t6. Search For Customer")
+    print("\t7. View Single Customer Details")
+    print("\t8. View All Customers")
+    print("\t9. Close Account")
+    print("\t10. Exit")
+    print("="*70)
+
